@@ -363,7 +363,7 @@ namespace WastelandRevelation
             }
             try
             {
-                Task.mainTasks = Fishing.Read(MainTasks.path);
+               // Task.mainTasks = Fishing.Read(MainTasks.path);
                 args.Player.SendSuccessMessage("[荒原启示录] 任务热重载完成");
             }
             catch (Exception ex)
