@@ -472,7 +472,7 @@ namespace WastelandRevelation
                                         
                                         foreach (var boss in goods.物品商品[id - 1].进度限制)
                                         {
-                                            args.Player.SendSuccessMessage("22222");
+                                           
                                             if (currentProg.Exists(member => member == boss))
                                             {
                                             }

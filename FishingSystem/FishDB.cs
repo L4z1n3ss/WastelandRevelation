@@ -18,3 +18,4 @@ namespace WastelandRevelation.FishingSystem
 
     }
 }
+ 
